@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "enabled": false,
+  "teamName": "",
+  "feature": "ScriptCollection",
+  "pdcaPhase": "do",
+  "orchestrationPattern": "leader",
+  "ctoAgent": "opus",
+  "startedAt": "2026-03-08T02:34:27.125Z",
+  "lastUpdated": "2026-03-08T02:37:41.633Z",
+  "teammates": [],
+  "progress": {
+    "totalTasks": 0,
+    "completedTasks": 0,
+    "inProgressTasks": 0,
+    "failedTasks": 0,
+    "pendingTasks": 0
+  },
+  "recentMessages": [
+    {
+      "from": "system",
+      "to": "all",
+      "content": "Phase check → act (auto-advanced)",
+      "timestamp": "2026-03-08T02:37:28.240Z"
+    }
+  ],
+  "sessionId": "0465b543-9eef-496a-a6b7-dbaa6d83a270"
+}

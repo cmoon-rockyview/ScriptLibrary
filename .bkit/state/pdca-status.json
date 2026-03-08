@@ -1,0 +1,502 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-03-08T02:37:28.234Z",
+  "activeFeatures": [
+    "ScriptCollection",
+    "new",
+    "[id]",
+    "edit",
+    "(auth)",
+    "login",
+    "register",
+    "(app)",
+    "authentication"
+  ],
+  "primaryFeature": "ScriptCollection",
+  "features": {
+    "ScriptCollection": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-07T21:00:33.603Z",
+        "lastUpdated": "2026-03-08T02:23:17.319Z"
+      },
+      "lastFile": "D:\\GISDEV01\\ScriptCollection\\components\\NavBar.tsx"
+    },
+    "new": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-07T21:05:55.334Z",
+        "lastUpdated": "2026-03-08T02:23:49.638Z"
+      },
+      "lastFile": "D:\\GISDEV01\\ScriptCollection\\app\\(app)\\scripts\\new\\page.tsx"
+    },
+    "[id]": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-07T21:06:19.827Z",
+        "lastUpdated": "2026-03-08T02:24:20.644Z"
+      },
+      "lastFile": "D:\\GISDEV01\\ScriptCollection\\app\\(app)\\scripts\\[id]\\ScriptDetailActions.tsx"
+    },
+    "edit": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-07T21:06:58.446Z",
+        "lastUpdated": "2026-03-08T02:24:36.107Z"
+      },
+      "lastFile": "D:\\GISDEV01\\ScriptCollection\\app\\(app)\\scripts\\[id]\\edit\\page.tsx"
+    },
+    "(auth)": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-08T02:20:33.926Z",
+        "lastUpdated": "2026-03-08T02:20:33.926Z"
+      },
+      "lastFile": "D:/GISDEV01/ScriptCollection/app/(auth)/layout.tsx"
+    },
+    "login": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-08T02:20:51.510Z",
+        "lastUpdated": "2026-03-08T02:20:51.510Z"
+      },
+      "lastFile": "D:/GISDEV01/ScriptCollection/app/(auth)/login/page.tsx"
+    },
+    "register": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-08T02:22:56.307Z",
+        "lastUpdated": "2026-03-08T02:36:44.864Z"
+      },
+      "lastFile": "D:\\GISDEV01\\ScriptCollection\\app\\(auth)\\register\\page.tsx"
+    },
+    "(app)": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-08T02:23:26.414Z",
+        "lastUpdated": "2026-03-08T02:23:37.679Z"
+      },
+      "lastFile": "D:\\GISDEV01\\ScriptCollection\\app\\(app)\\page.tsx"
+    },
+    "authentication": {
+      "phase": "act",
+      "phaseNumber": 5,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-03-08T02:37:28.232Z",
+        "lastUpdated": "2026-03-08T02:37:28.233Z"
+      },
+      "previousPhase": "check",
+      "autoAdvanced": true
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-03-07T20:27:58.329Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-03-08T02:37:28.234Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-03-07T21:00:33.603Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:00:41.130Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:00:44.734Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:01:46.636Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:02:06.575Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:02:17.584Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:02:30.782Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:02:43.659Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:02:58.282Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:03:07.497Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:03:20.717Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:03:30.991Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:03:45.717Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:04:06.842Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:04:24.849Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:04:55.158Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:05:12.844Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:05:28.619Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:05:55.334Z",
+      "feature": "new",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:06:19.827Z",
+      "feature": "[id]",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:06:37.188Z",
+      "feature": "[id]",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:06:58.446Z",
+      "feature": "edit",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:37:23.952Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:37:45.950Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:49:15.889Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:49:20.860Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:49:24.156Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:49:30.103Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:49:33.872Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:49:37.175Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:49:41.840Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:49:48.288Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:49:56.183Z",
+      "feature": "[id]",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:50:01.533Z",
+      "feature": "edit",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:50:05.612Z",
+      "feature": "edit",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:50:09.900Z",
+      "feature": "new",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T21:50:13.626Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T22:28:51.331Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T22:28:55.656Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-07T22:29:02.513Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:19:34.751Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:19:44.816Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:19:52.323Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:20:10.590Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:20:21.224Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:20:33.926Z",
+      "feature": "(auth)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:20:51.510Z",
+      "feature": "login",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:22:56.307Z",
+      "feature": "register",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:23:03.853Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:23:17.319Z",
+      "feature": "ScriptCollection",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:23:26.414Z",
+      "feature": "(app)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:23:37.679Z",
+      "feature": "(app)",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:23:49.638Z",
+      "feature": "new",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:24:08.418Z",
+      "feature": "[id]",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:24:20.644Z",
+      "feature": "[id]",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:24:36.107Z",
+      "feature": "edit",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:36:39.700Z",
+      "feature": "register",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:36:44.864Z",
+      "feature": "register",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-03-08T02:37:28.234Z",
+      "feature": "authentication",
+      "phase": "act",
+      "action": "updated"
+    }
+  ]
+}

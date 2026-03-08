@@ -1,0 +1,33 @@
+/*
+ * app/globals.css
+ *
+ * Global stylesheet for the entire application.
+ *
+ * The three @tailwind directives below inject Tailwind CSS's base styles,
+ * component styles, and utility classes into the final CSS bundle.
+ *
+ * @tailwind base     — resets browser default styles for consistency
+ * @tailwind components — component classes (rarely needed but required by Tailwind)
+ * @tailwind utilities — all the utility classes like bg-blue-500, p-4, text-white, etc.
+ *
+ * You can add custom CSS below the @tailwind directives if needed.
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Custom global styles
+ * Keep these minimal — prefer Tailwind utility classes in components.
+ */
+
+/* Smooth scrolling for the whole page */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Ensure code blocks inside the syntax highlighter scroll horizontally on small screens */
+pre {
+  overflow-x: auto;
+}
