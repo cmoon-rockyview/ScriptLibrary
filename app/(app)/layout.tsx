@@ -27,7 +27,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       <NavBar />
 
       {/* Page content — each page renders inside this wrapper */}
-      <main className="max-w-6xl mx-auto px-4 py-8">
+      <main className="min-h-screen max-w-7xl mx-auto px-4 sm:px-6 pt-1 pb-3 bg-gradient-to-br from-slate-50 via-white to-fuchsia-50/20 dark:from-slate-950 dark:via-slate-900 dark:to-accent-950/20 transition-colors duration-300">
         {children}
       </main>
     </>

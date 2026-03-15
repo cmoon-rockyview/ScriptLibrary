@@ -48,11 +48,11 @@ export default function SearchBar({ onSearch }: SearchBarProps) {
   }, [value, onSearch]);
 
   return (
-    <div className="relative flex-1">
+    <div className="relative flex-1 group">
       {/* Search icon inside the input field */}
-      <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+      <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
         <svg
-          className="h-4 w-4 text-gray-400"
+          className="h-5 w-5 text-slate-400 group-focus-within:text-accent-500 transition-colors duration-200"
           fill="none"
           stroke="currentColor"
           viewBox="0 0 24 24"
@@ -72,9 +72,21 @@ export default function SearchBar({ onSearch }: SearchBarProps) {
         value={value}
         onChange={(e) => setValue(e.target.value)}
         placeholder="Search scripts by title, type, purpose, note, or tags..."
-        className="w-full pl-10 pr-4 py-2.5 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 bg-white placeholder:text-slate-400 text-slate-900 transition-all"
+        className="w-full pl-12 pr-5 py-3 border border-slate-200 dark:border-slate-700 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-accent-500/20 focus:border-accent-500 bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm placeholder:text-slate-400 dark:placeholder:text-slate-500 text-slate-900 dark:text-slate-100 shadow-sm focus:shadow-md focus:shadow-accent-500/10 transition-all duration-200"
         aria-label="Search scripts"
       />
+      {/* Clear button */}
+      {value && (
+        <button
+          type="button"
+          onClick={() => setValue('')}
+          className="absolute inset-y-0 right-0 pr-3 flex items-center text-slate-400 hover:text-slate-600 transition-colors"
+        >
+          <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      )}
     </div>
   );
 }

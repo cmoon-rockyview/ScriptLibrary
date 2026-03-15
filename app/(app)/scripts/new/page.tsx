@@ -16,11 +16,11 @@
 
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { supabase } from '@/lib/supabase';
 import ScriptForm from '@/components/ScriptForm';
-import type { CreateScriptInput } from '@/types/script';
+import type { CreateScriptInput, Folder } from '@/types/script';
 
 export default function CreateScriptPage() {
   const router = useRouter();
@@ -28,12 +28,32 @@ export default function CreateScriptPage() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState('');
 
+  // Folders for the folder assignment dropdown
+  const [folders, setFolders] = useState<Folder[]>([]);
+
+  useEffect(() => {
+    supabase
+      .from('folders')
+      .select('*')
+      .eq('is_deleted', false)
+      .order('name', { ascending: true })
+      .then(({ data }) => {
+        if (data) setFolders(data as Folder[]);
+      });
+  }, []);
+
+  function handleFolderCreated(folder: Folder) {
+    setFolders((prev) => [...prev, folder].sort((a, b) => a.name.localeCompare(b.name)));
+  }
+
   async function handleSubmit(data: CreateScriptInput) {
     setIsSubmitting(true);
     setSubmitError('');
 
     try {
-      // Get the current user's email to record as the creator.
+      // Get the current user so we can record their ID and email on the new script.
+      // user.id  → user_id column (UUID): required for RLS — the DB uses this to filter rows per user.
+      // user.email → created_by / updated_by columns (TEXT): human-readable display string.
       const { data: { user } } = await supabase.auth.getUser();
       const userEmail = user?.email ?? 'unknown';
 
@@ -43,10 +63,11 @@ export default function CreateScriptPage() {
           title: data.title,
           script_type: data.script_type,
           full_script: data.full_script ?? null,
-          task: data.task ?? null,
           purpose: data.purpose ?? null,
           note: data.note ?? null,
           tags: data.tags ?? [],
+          folder_id: data.folder_id ?? null,
+          user_id: user?.id ?? null,   // RLS: ties this script to the creating user
           created_by: userEmail,
           updated_by: userEmail,
           version_no: 1,
@@ -87,6 +108,8 @@ export default function CreateScriptPage() {
           onSubmit={handleSubmit}
           isSubmitting={isSubmitting}
           submitLabel="Save Script"
+          availableFolders={folders}
+          onFolderCreated={handleFolderCreated}
         />
       </div>
     </div>

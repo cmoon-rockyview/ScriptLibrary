@@ -31,8 +31,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <body className={`${inter.className} antialiased bg-slate-50 text-slate-900 min-h-screen`}>
+    <html lang="en" suppressHydrationWarning>
+      <body className={`${inter.className} antialiased bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 min-h-screen transition-colors duration-300`}>
+        {/* Runs synchronously before any content renders to prevent flash of wrong theme.
+            Must be in <body>, not <head>, in Next.js App Router. */}
+        {/* Runs synchronously before paint to prevent flash of wrong theme/color.
+            Also restores the saved color theme (data-color-theme attribute). */}
+        <script dangerouslySetInnerHTML={{ __html: `(function(){var s=localStorage.getItem('theme');if(s==='dark'||(s===null&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.classList.add('dark')}var c=localStorage.getItem('colorTheme');if(c){document.documentElement.setAttribute('data-color-theme',c)}})()` }} />
         {children}
       </body>
     </html>

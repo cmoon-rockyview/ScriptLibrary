@@ -191,6 +191,57 @@ Search should support:
 6. The script preview should be read-only.
     
 
+## 7-1. Drag and Drop function
+1. Users can drag and drop their scripts to the application. Multiple files are possible.
+2. The appliation immediately categorize the script type based on the extensions
+3. Users can fill the other information later. 
+4. The script info is updated in DB
+
+
+## 7-2. Create Folders.
+1. I'd like to have (virutual) folders to separate the scripts.
+2. Users can create the folders and drag and drop the scripts to the folders
+
+
+## 7-3. Drag and Drop folder
+1. Users can drag and drop a folder.
+2. Automatically this creates a folder with the same name. 
+3. If there are the same folder, copy the the files in the folder to the folder in the application
+4. this includes 7-1. Drage and Drop function
+5. 
+
+## 7-4. Drag and Drop Folder 2
+1. The the folders that have been dragged and dropped also exist in each Script Type tab.
+
+## 7-5. When deleting a folder, it asks if it delete all the scripts in the folder or not
+
+## 7-6. Make it possible to create child folders and move folders to under another folder
+
+## 7-7. When importing folder, the folder name should be a tag as well.
+
+## 7-8. When importing a folder, there must have an option to accept all the script at once.
+
+## 7-9. The script-type section on right section must show the child folders. At this moment, it shows only scripts regarless of child folders.
+
+## 7-10. when clicking the child folder under script-type section, it should show all content (scripts and folders) in the folder.
+
+## 7-11. I'd like to search folders as well on the left panel. Create this function.
+
+## 7-12. I need a function to collapse and expand folders on th left section
+
+## 7-13. If there is the same scripts in the same folder when drag and drop folders or adding scripts, it should ask users if they want to overwrite them or keep old ones.
+
+## 7-14. Users should be able to add a new script from a folder.
+
+## 7-15 Users must see only own scripts. Scirpts are not exposed to everyone. 
+## 7-16 Only cloudgisdeveloper@gmail.com is administratoror. Only this account can see everyone's scripts
+
+## 7-17 Admin can see all the users and enable and disable the users any time
+
+
+
+ 
+
 ---
 
 ## 8. Delete Behavior

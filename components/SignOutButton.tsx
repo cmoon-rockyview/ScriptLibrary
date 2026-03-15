@@ -33,7 +33,7 @@ export default function SignOutButton() {
   return (
     <button
       onClick={handleSignOut}
-      className="text-sm font-medium text-slate-500 hover:text-slate-700 transition-colors"
+      className="text-sm font-semibold text-slate-500 hover:text-rose-600 hover:bg-rose-50 px-3 py-1.5 rounded-lg transition-colors"
     >
       Sign Out
     </button>

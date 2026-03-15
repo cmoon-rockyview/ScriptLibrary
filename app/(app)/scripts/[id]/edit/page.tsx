@@ -17,7 +17,7 @@ import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { supabase } from '@/lib/supabase';
 import ScriptForm from '@/components/ScriptForm';
-import type { Script, CreateScriptInput } from '@/types/script';
+import type { Script, Folder, CreateScriptInput } from '@/types/script';
 
 interface EditScriptPageProps {
   params: { id: string };
@@ -27,6 +27,7 @@ export default function EditScriptPage({ params }: EditScriptPageProps) {
   const router = useRouter();
 
   const [script, setScript] = useState<Script | null>(null);
+  const [folders, setFolders] = useState<Folder[]>([]);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState('');
 
@@ -34,24 +35,34 @@ export default function EditScriptPage({ params }: EditScriptPageProps) {
   const [submitError, setSubmitError] = useState('');
 
   useEffect(() => {
-    async function fetchScript() {
-      const { data, error } = await supabase
-        .from('scripts')
-        .select('*')
-        .eq('id', params.id)
-        .eq('is_deleted', false)
-        .single();
+    async function fetchData() {
+      // Fetch the script and the folder list in parallel
+      const [{ data: scriptData, error: scriptError }, { data: folderData }] =
+        await Promise.all([
+          supabase
+            .from('scripts')
+            .select('*')
+            .eq('id', params.id)
+            .eq('is_deleted', false)
+            .single(),
+          supabase
+            .from('folders')
+            .select('id, name, created_by, created_at, updated_at, is_deleted')
+            .eq('is_deleted', false)
+            .order('name'),
+        ]);
 
-      if (error || !data) {
+      if (scriptError || !scriptData) {
         setLoadError('Script not found.');
       } else {
-        setScript(data as Script);
+        setScript(scriptData as Script);
       }
 
+      setFolders((folderData ?? []) as Folder[]);
       setLoading(false);
     }
 
-    fetchScript();
+    fetchData();
   }, [params.id]);
 
   async function handleSubmit(data: CreateScriptInput) {
@@ -70,10 +81,10 @@ export default function EditScriptPage({ params }: EditScriptPageProps) {
           title: data.title,
           script_type: data.script_type,
           full_script: data.full_script ?? null,
-          task: data.task ?? null,
           purpose: data.purpose ?? null,
           note: data.note ?? null,
           tags: data.tags ?? [],
+          folder_id: data.folder_id ?? null,
           updated_by: userEmail,
           version_no: script.version_no + 1,
         })
@@ -85,7 +96,7 @@ export default function EditScriptPage({ params }: EditScriptPageProps) {
         return;
       }
 
-      router.push(`/scripts/${script.id}`);
+      router.push('/');
       router.refresh();
 
     } finally {
@@ -116,8 +127,8 @@ export default function EditScriptPage({ params }: EditScriptPageProps) {
   return (
     <div className="max-w-3xl mx-auto">
       <div className="mb-6">
-        <h1 className="text-2xl font-bold text-slate-900">Edit Script</h1>
-        <p className="text-sm text-slate-500 mt-1">
+        <h1 className="text-2xl font-bold text-slate-900 dark:text-slate-100">Edit Script</h1>
+        <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
           Currently at version {script.version_no}. Saving will increment to v{script.version_no + 1}.
         </p>
       </div>
@@ -128,20 +139,21 @@ export default function EditScriptPage({ params }: EditScriptPageProps) {
         </div>
       )}
 
-      <div className="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+      <div className="bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 p-6">
         <ScriptForm
           initialValues={{
             title: script.title,
             script_type: script.script_type,
             full_script: script.full_script ?? '',
-            task: script.task ?? '',
             purpose: script.purpose ?? '',
             note: script.note ?? '',
             tags: script.tags ?? [],
+            folder_id: script.folder_id ?? null,
           }}
           onSubmit={handleSubmit}
           isSubmitting={isSubmitting}
           submitLabel="Update Script"
+          availableFolders={folders}
         />
       </div>
     </div>
